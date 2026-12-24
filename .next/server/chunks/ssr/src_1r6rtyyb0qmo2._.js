@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[60168,a=>{var b=a.i(7997),c=a.i(81353);a.s(["default",0,function(){return(0,b.jsx)(c.default,{})}])},83281,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/src/components/ChristmasExperience.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/components/ChristmasExperience.tsx","default");a.s(["default",0,b])},81353,a=>{var b=a.i(83281);a.n(b)}]})(),28004,function(a){a.n(a.i(60168))}];
+
+//# sourceMappingURL=src_1r6rtyyb0qmo2._.js.map
